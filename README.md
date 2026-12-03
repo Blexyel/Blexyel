@@ -14,7 +14,7 @@ fn main() {
     
     println!("\x1b[93mthanks for dropping by!\x1b[0m");
     
-    println!("Name: {} \nRole: {} \nCallsign: {} \nLanguages spoken: {} \nLanguage WIP: {} \nDicord: @{}", name, role, langs, langs_wip, dc_contact);
+    println!("Name: {} \nRole: {} \nCallsign: {} \nLanguages spoken: {} \nLanguage WIP: {} \nDicord: @{}", name, role, callsign, langs, langs_wip, dc_contact);
 }
 
 ```
