@@ -7,7 +7,7 @@
 fn main() {
     let name = "Blexyel";
     let role = "ScriptKiddie";
-    let callsign = "DO9BLX"
+    let callsign = "DO9BLX";
     let langs = "de_DE, en_US";
     let langs_wip = "nl_NL";
     let dc_contact= "blexyel.wtf";
