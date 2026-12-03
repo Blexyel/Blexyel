@@ -7,13 +7,14 @@
 fn main() {
     let name = "Blexyel";
     let role = "ScriptKiddie";
+    let callsign = "DO9BLX"
     let langs = "de_DE, en_US";
     let langs_wip = "nl_NL";
     let dc_contact= "blexyel.wtf";
     
     println!("\x1b[93mthanks for dropping by!\x1b[0m");
     
-    println!("Name: {} \nRole: {} \nLanguages spoken: {} \nLanguage WIP: {} \nDicord: @{}", name, role, langs, langs_wip, dc_contact);
+    println!("Name: {} \nRole: {} \nCallsign: {} \nLanguages spoken: {} \nLanguage WIP: {} \nDicord: @{}", name, role, langs, langs_wip, dc_contact);
 }
 
 ```
